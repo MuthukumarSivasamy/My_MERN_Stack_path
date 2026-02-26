@@ -1,0 +1,17 @@
+{
+  "name": "my-html-project",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon --exec \"cls && node\" ./src/index.js -q"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "nodemon": "^3.1.11",
+    "tailwindcss": "^4.2.1"
+  }
+}
