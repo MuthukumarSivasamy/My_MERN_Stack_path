@@ -1,0 +1,147 @@
+<!DOCTYPE html> <!--DTD-->
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css"> 
+    <title>My First HTML Page</title>
+</head>
+
+
+
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-heading">
+                <h2>Muthukumar Sivasamy | Portfolio</h2>
+            </div>
+            <div class="hamburger" id="hamburger">&#9776;</div>
+            <div class="menu" id="menu">
+                <ul class="menu-items">
+                    <li>
+                        <a href="#home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#about">About </a>
+                    </li>
+                    <li>
+                        <a href="#portfolio">Portfolio</a>
+                    </li>
+                    <li>
+                        <a href="#contact-me"> Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu');
+
+// Toggle menu on hamburger click
+        hamburger.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+
+// Close menu when clicking a menu item
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('active');
+            });
+        });
+
+    </script>
+
+
+    <!-- Hero section -->
+    <section id="home" class="hero">
+        <div class="intro">
+            <div class="headings">
+                <h3 class="greet-heading"><b>Hello, I'm</b></h3>
+                <h1 class="my-heading"><strong>Muthukumar Sivasamy</strong> </h1>
+                <h4 class="sub-heading">
+                    A Software Engineer with 3 years of Experience.
+                </h4>
+            </div>
+            <div class="intro-buttons">
+                <button class="btn common-btn">Hire Me</button>
+                <button class="btn ghost-btn">Get Resume</button>
+            </div>
+        </div>
+    </section>
+
+     <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-text">
+            <h1 class="my-heading">About Me</h1>
+            <p class="lead-para">
+                I’m an aspiring web developer currently building 
+                my foundation in front-end technologies like HTML, CSS, and JavaScript.
+                 My journey started with curiosity about how websites are structured and 
+                 styled, and I’ve been steadily learning how to bring ideas to life on the browser. 
+                 This portfolio is a reflection of my practice, experiments, and 
+                 progress as I grow into a full-fledged developer.
+            </p>
+            <p>
+               As a fresher, I’m focused on strengthening my core skills and
+                exploring how these fundamentals connect to modern frameworks and tools. 
+                Every project here represents a step forward in my learning path—from 
+                simple layouts to interactive components. 
+                I’m excited to keep expanding my knowledge and eventually 
+                transition into full-stack development, while sharing my growth along the way.
+            </p>
+        </div>
+        <div class="about-image">
+            <img src="images/468309080_460788277027268_4635711268387154053_n.jpg" alt="About Image">
+        </div>
+    </section>
+
+
+    <section id="portfolio" class="experience">
+        <div class="experience-content">
+        <h2 class="experience-heading">Experience</h2>
+        <div class="projects">
+            <div class="card">
+                <h3 class="project-heading">Portfolio Website</h3>
+                <p class="project-detail">This very site is my first step into showcasing my learning journey.</p>
+            </div>
+            <div class="card">
+                <h3 class="project-heading">HTML & CSS Practice</h3>
+                <p class="project-detail">Simple layouts and styled pages to practice structure and design.</p>
+            </div>
+            <div class="card">
+                <h3 class="project-heading">JavaScript Basics</h3>
+                <p class="project-detail">Interactive components like buttons, forms, and small scripts.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    
+    <section id="contact-me" class="contact">
+            <h2 class="contact-head">Contact Me</h2>
+            <form class="contact-details-message">
+                <fieldset class="contact-details">
+                    <legend>Your details</legend>
+                    <label for="name">Name :</label>
+                    <input type="text" id="name" name="Name">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="Email">
+                </fieldset>
+                <div class="contact-message">
+                    <p>Your message :</p>
+                    <textarea name="message" ></textarea>
+                </div>
+                <button type="button">Submit</button>
+            </form>
+
+    </section>
+
+
+
+</body>
+
+</html>
