@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <style>
+        input[type="checkbox"]{
+            appearance: none;
+            width: 25px;
+            height: 25px;
+            cursor: pointer;
+            margin-right: 15px;
+            border: 2px solid #555;
+            border-radius: 50%;
+        }
+
+        input[type="checkbox"]:checked{
+            background-color: black;
+        }
+
+        #myList li{
+            display: flex;
+        }
+
+        li{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+        }
+    </style>
+</head>
+<body class="bg-[#384959] flex flex-col ">
+    <div class="bg-[#6c9bca] mt-20 p-10 flex flex-col items-center justify-center rounded-4xl self-center">
+        <h1 class=" text-3xl font-serif">Add Your ToDo Here </h1>
+        <input type="text" value="" id="input" class="bg-[#88bdf1] mt-7 rounded-xl px-5 py-2 text-xl focus:outline-none">
+        <button id="addtask" class="mt-4 bg-[#6b8aa7] rounded-4xl px-5 py-2 text-xl font-semibold cursor-pointer hover:bg-[#384959] hover:text-neutral-300 ">Add Task</button>
+    </div>
+
+    <div class=" flex items-center justify-center">
+        <div class="bg-[#6c9bca] my-20 mx-10 p-10 flex flex-col items-center justify-center rounded-4xl">
+            <h1 class="text-3xl font-serif mb-5">My Upcoming ToDo's </h1>
+            <ul id="myList" class="text-xl ">
+                
+                <!-- <li>Task 1 fkyfkytfuygkjhlkhslkhalfihisfhl</li>
+                <li>Task 2</li>
+                <li>Task 3</li>
+                <li>Task 4</li> -->
+            </ul>
+        </div>
+
+        <div class="bg-[#6c9bca] my-20 mx-10 p-10 flex flex-col items-center justify-center rounded-4xl">
+            <h1 class="text-3xl font-serif mb-5">My Completed ToDo's </h1> 
+            <ul id="completedTask" class="text-xl">
+                <!-- <li>Task 1 fkyfkytfuygkjhlkhslkhalfihisfhl</li>
+                <li>Task 2</li>
+                <li>Task 3</li>
+                <li>Task 4</li> -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="ToDo_app.js"></script>
+</body>
+</html>

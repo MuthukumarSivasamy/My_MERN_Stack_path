@@ -17,7 +17,7 @@ img {
 }
 
 
-/* Header Navbar Styles */
+
 
 .navbar {
     display: flex;
@@ -55,7 +55,7 @@ img {
 }
 
 
-/* Hamburger  */
+
 .hamburger {
     display: block; 
     font-size: 2rem;
@@ -65,7 +65,7 @@ img {
     
 }
 
-/* Hide menu by default on mobile */
+
 .menu {
     display: none;
     position: absolute; 
@@ -77,12 +77,12 @@ img {
     border-radius: 0 0 10px 10px;
 }
 
-/* Show menu when active */
+
 .menu.active {
     display: block;
 }
 
-/* Mobile menu vertical layout */
+
 @media (max-width: 767px) {
     .menu ul {
         flex-direction: column;
@@ -94,7 +94,7 @@ img {
     }
 }
 
-/* Desktop version */
+
 @media (min-width: 768px) {
     .hamburger {
         display: none; 
@@ -118,7 +118,7 @@ img {
     }
 }
 
-/* Main Hero Section Styles */
+
 
 
 .hero {
@@ -161,7 +161,7 @@ img {
 }
 
 
-/* About section styles */
+
 .about {
     display: flex;
     align-items: center;
@@ -197,7 +197,7 @@ img {
 }
 
 
-/* Experience section */
+
 .experience {
     background-image: url(/src/images/blue-stationery-table.jpg);
     background-repeat: no-repeat;
@@ -229,7 +229,7 @@ img {
     }
 }
 
-/* contact section */
+
 .contact {
     display: grid;
     grid-template-columns: 1fr 2fr;
