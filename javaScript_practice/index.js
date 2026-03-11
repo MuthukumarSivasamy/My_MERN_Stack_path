@@ -164,7 +164,7 @@ console.log(lengthMax);
 // reduce() method executes a "reducer" callback function on each element of an array, 
 // resulting in a single output value (which can be a number, a string, an object, etc.).
 
-// concat all strings, longets string, count total charecter
+// concat all strings, longest string, count total charecter
 const combinedSubjects = subjects.reduce((acc, subject) => acc + " " + subject);
 console.log(combinedSubjects);
 
@@ -185,6 +185,35 @@ const arr1 = [1, 2, 3];
 const arr2 = [4, 5, 6];
 const arr3 = [...arr1, ...arr2];
 console.log(arr3);
+
+
+
+// h = 10;
+console.log(h);
+var h;
+
+// j=10;
+// let j;
+// console.log(j);
+
+
+
+// function scope(){
+//     v=10;
+// }
+// console.log(v);
+
+const myPromise = new Promise((resolve, reject) => {
+    kept =true;
+    if(kept){
+        resolve("Promise kept")
+    } else {
+        reject("promise Broken")
+    }
+});
+// console.log(myPromise);
+myPromise.then((value)=>console.log(value));
+
 
 
 
